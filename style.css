@@ -1,0 +1,25 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #540000;
+    padding: 40px;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 10px 15px;
+    margin: 5px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+#output {
+    margin-top: 20px;
+    background: rgb(221, 215, 215);
+    padding: 20px;
+    border-radius: 8px;
+    min-height: 50px;
+}
